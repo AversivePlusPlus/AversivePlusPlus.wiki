@@ -1,0 +1,24 @@
+#Intstall on Debian/Ubuntu
+
+Aversive++ project provide a Private Debian Repository.
+
+It has been tested with Debian and Ubuntu, but should work with any apt-based distribution.
+You can try to execute the following commands to install the private repository. 
+You must execute these commands with root access. The best way to do that is to copy/past this code in a script file, and execute it with `sudo` :
+
+`install_aversiveplusplus.sh`
+```bash
+#!/bin/bash
+
+## Add the deb repository to your sources.list
+echo "deb http://deb.aversiveplusplus.com aversiveplusplus main" > /etc/apt/sources.list.d/aversiveplusplus.list
+
+## Add the repos'key to your keys
+wget -O - http://deb.aversiveplusplus.com/aversiveplusplus.gpg.key | apt-key add -
+
+## Update
+apt-get update
+
+## Install
+apt-get install aversive++
+```
