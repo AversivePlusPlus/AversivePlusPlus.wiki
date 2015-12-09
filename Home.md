@@ -2,5 +2,5 @@
 
 ##Tutorials
 
-[Install on Debian/Ubuntu](install_deb)
-[Compile the "Hello World!"](hello_world)
+ - [Install on Debian/Ubuntu](install_deb)
+ - [Compile the "Hello World!"](hello_world)
