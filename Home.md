@@ -7,6 +7,6 @@
  - [Install on Debian/Ubuntu](install_deb)
  - [Compile the "Hello World!"](hello_world)
 
-## Microcontrollers
+## Deploy on microcontrollers
 
- - [STM32](stm32)
+ - [STM32](deploy-stm32)
