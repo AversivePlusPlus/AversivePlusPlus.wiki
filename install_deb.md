@@ -32,7 +32,7 @@ chmod +x install_aversiveplusplus.sh
 
 And then run the script
 ```bash
-./install_aversiveplusplus.sh
+sudo ./install_aversiveplusplus.sh
 ```
 
 The aversive++ package is installed.
