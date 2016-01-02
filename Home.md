@@ -5,6 +5,7 @@
 ### Install
 
  - [Install on Debian/Ubuntu](install_deb)
+ - [Install on Windows](install_win)
  - [Compile the "Hello World!"](hello_world)
 
 ### Deploy on microcontrollers
