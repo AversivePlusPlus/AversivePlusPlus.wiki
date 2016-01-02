@@ -3,6 +3,8 @@
 An installer will be soon available on the official website.
 Juste wait a little ! ;)
 
+Here is a [temporary link](https://drive.google.com/file/d/0B9V_NolZXjZ-elRnSWwwVWRiTEU/view?usp=sharing).
+
 # Dependencies
 
 There is no compulsory dependencies for installing and using Aversive++, but here are the recommanded programs to have : 
