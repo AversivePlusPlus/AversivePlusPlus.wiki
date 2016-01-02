@@ -1,0 +1,21 @@
+# Installer
+
+An installer will be soon available on the official website.
+Juste wait a little ! ;)
+
+# Dependencies
+
+There is no compulsory dependencies for installing and using Aversive++, but here are the recommanded programs to have : 
+
+ - [MinGW](http://sourceforge.net/projects/mingw/files/latest/download?source=files)
+ - [CMake](https://cmake.org/files/v3.4/cmake-3.4.1-win32-x86.exe)
+ - [Git](https://github.com/git-for-windows/git/releases/download/v2.6.4.windows.1/Git-2.6.4-64-bit.exe)
+
+## Target-specific compilers : 
+
+ - [GCC ARM Embedded](https://launchpad.net/gcc-arm-embedded/5.0/5-2015-q4-major/+download/gcc-arm-none-eabi-5_2-2015q4-20151219-win32.exe)
+
+## IDE
+
+ - [QtCreator (recommended)](http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe)
+ - [Coocox (Alternative IDE for ARM targets)](http://www.coocox.org/download.php?downIndex=CoIDE)
