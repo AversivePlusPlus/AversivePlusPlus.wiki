@@ -10,6 +10,7 @@
 ### Develop
 
  - [Compile the "Hello World!"](hello_world)
+ - [Create a new module](new_module)
 
 ### Deploy on microcontrollers
 
