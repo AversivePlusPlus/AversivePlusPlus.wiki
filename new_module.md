@@ -27,8 +27,14 @@ git pull license master
 
 Be careful, however : The copyright is given to Xenomorphales. If you don't want that, you should change the License's copyright statement, or not use this repository.
 
-## Push
+## Save it to the server
 
 ```bash
 git push -u origin master
 ```
+
+## Add the module to the library
+
+Especially if your module has dependencies, you will not be able to compile it as-is.
+The module need to be included into a library.
+Pleases, follow [this tutorial](add_module) to add it to your local copy of Aversive++
