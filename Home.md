@@ -8,9 +8,15 @@
  - [Install on Windows](install_win)
  - [Install from sources](install_sources)
 
+### Learn
+
+ - [Create a new project](hello_world)
+ - [The HAL interface](learn_hal)
+ - [The Stream interface](learn_stream)
+ - [The Device interface](learn_device)
+
 ### Develop
 
- - [Compile the "Hello World!"](hello_world)
  - [Create a new module](new_module)
  - [Add a module to Aversive++](add_module)
 
