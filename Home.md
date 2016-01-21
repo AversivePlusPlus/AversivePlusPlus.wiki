@@ -10,10 +10,15 @@
 
 ### Learn
 
+#### Beginners
+
  - [Create a new project](hello_world)
- - [The HAL interface](learn_hal)
  - [The Stream interface](learn_stream)
  - [The Device interface](learn_device)
+
+#### Advanced
+
+ - [The HAL interface](learn_hal)
 
 ### Develop
 
