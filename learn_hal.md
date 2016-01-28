@@ -27,4 +27,24 @@ In the pin's case, you have to initialize it with the `init` function (as Input 
 
 ## PWM
 
+Here is an example code to set a PWM : 
+
+```c++
+#include <hal/pwm.hpp>
+
+// First, the timer must be initialized
+TIMER::Settings settings;
+settings.period = 1000000; // 1 second
+TIMER::init(TIMER1, settings);
+
+// Then you can initialize any pwm channel of the timer
+PWM::Settings pwm_settings;
+pwm_settings.polarity = PWM::Polarity::HIGH;
+PWM::init(TIMER1_CH1, A1, pwm_settings);
+
+TIMER::start(); // Always start the timer ;)
+
+PWM::setPulseWidth(TIMER1_CH1, 10); // Do what you want !
+```
+
 ## ENCODER
