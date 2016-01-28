@@ -1,3 +1,9 @@
+# Disclaimer (outdated)
+
+The package and repositories are outdated. 
+It was created for test purpose and will not be updated until the project reach it's first release. 
+If you want to install the development version, please, follow [this tutorial](install_sources).
+
 #Intstall on Debian/Ubuntu
 
 Aversive++ project provide a Private Debian Repository.
