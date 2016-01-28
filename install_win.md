@@ -1,3 +1,10 @@
+# Disclaimer
+
+The installer is outdated. 
+It was created for tests purpose, and will not be updated until the project reach it's first release. 
+If you want to install it on windows anyway, you can follow [this tutorial](install_sources).
+But be informed that it will not be easy to do since the source installation is designed to work on linux. It is supposed to be possible on windows, but not guaranteed.
+
 # Installer
 
 An installer will be soon available on the official website.
