@@ -1,4 +1,4 @@
-# Disclaimer
+# Disclaimer (outdated)
 
 The installer is outdated. 
 It was created for tests purpose, and will not be updated until the project reach it's first release. 
