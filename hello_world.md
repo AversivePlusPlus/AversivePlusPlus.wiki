@@ -61,3 +61,38 @@ make
 ```
 
 The final binary (in elf format) will be `build/$NAME`.
+
+##The example code
+
+```c++
+#include <hal/uart.hpp>
+
+using namespace HAL;
+
+#define MSG "Hello\n"
+
+auto& MY_UART = SERIAL_USART1; // Choose the UART
+auto& TX = A1;                 // Choose the TX pin
+auto& RX = A2;                 // Choose the RX pin
+
+int main(int, char**) {
+  UART::Settings settings;
+  settings.baudrate = 9600;
+  settings.parity = UART::Parity::NONE;
+  settings.stop_bit = UART::StopBit::ONE_BIT;
+  settings.word_size = 8;
+
+  UART::init(MY_UART, TX, RX, settings);
+
+  while(1) {
+      UART::write(MY_UART, (u8*)MSG, sizeof(MSG));
+    }
+
+  return 0;
+}
+
+```
+
+This program is supposed to send "Hello" continuously to the UART interface.
+Of course, you need to know the hardware you are compiling for.
+Check in the microcontoller's datasheet to see which pin can be used with which UART.
