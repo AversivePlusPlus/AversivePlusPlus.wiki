@@ -4,8 +4,6 @@
 
 ### Install
 
- - [Install on Debian/Ubuntu](install_deb)
- - [Install on Windows](install_win)
  - [Install from sources](install_sources)
 
 ### Learn
