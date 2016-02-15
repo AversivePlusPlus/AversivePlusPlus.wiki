@@ -14,6 +14,14 @@ If you cloned the repository without this option, and you don't want to clone th
 git submodule update --init -r
 ```
 
+## Prerequisites
+
+The library needs some software installed to be compiled.
+Here are distribution-specific scripts for installing prerequisites packages : 
+
+ - [ubuntu](https://github.com/AversivePlusPlus/ci/blob/master/ubuntu/install.sh)
+ - [debian](https://github.com/AversivePlusPlus/ci/blob/master/debian/install.sh)
+
 ## Make
 
 This command will make the library for each supported microcontroller.
