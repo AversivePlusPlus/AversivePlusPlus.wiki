@@ -18,7 +18,7 @@ git pull module master
 
 The main advantage of this repository is that you can pull new commits if there is a change in the compilation chain.
 
-You can also optionally add a MIT License to you repository : 
+You can also optionally add a BSD 3-Clause License to you repository : 
 
 ```bash
 git remote add license https://github.com/AversivePlusPlus/template-license.git
