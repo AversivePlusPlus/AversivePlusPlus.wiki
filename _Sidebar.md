@@ -19,6 +19,6 @@
  - [Create a new module](new_module)
  - [Add a module to Aversive++](add_module)
 
-- Deploy on microcontrollers
+- Deploy
 
  - [STM32](deploy-stm32)
