@@ -1,28 +1,24 @@
-# Aversive++ Wiki
+# [en](home)
 
-## Geting started
-
-### Install
+- Install
 
  - [Install from sources](install_sources)
 
-### Learn
-
-#### Beginners
+- Beginners
 
  - [Create a new project](hello_world)
  - [The Stream interface](learn_stream)
  - [The Device interface](learn_device)
 
-#### Advanced
+- Advanced
 
  - [The HAL interface](learn_hal)
 
-### Develop
+- Develop
 
  - [Create a new module](new_module)
  - [Add a module to Aversive++](add_module)
 
-### Deploy on microcontrollers
+- Deploy on microcontrollers
 
  - [STM32](deploy-stm32)
