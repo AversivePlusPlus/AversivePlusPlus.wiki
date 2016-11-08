@@ -1,5 +1,7 @@
 # Aversive++ Wiki
 
+DISCLAIMER : this wiki is a little outdated, and will be modified to fit the newest developpments of the library.
+
 ## Getting started
 
 ### Install
@@ -13,10 +15,6 @@
  - [Create a new project](hello_world)
  - [The Stream interface](learn_stream)
  - [The Device interface](learn_device)
-
-#### Advanced
-
- - [The HAL interface](learn_hal)
 
 ### Develop
 
